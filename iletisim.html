@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim | Atlas Danışmanlık</title>
+  <meta name="description" content="Atlas Danışmanlık ile iletişime geçin: adres, e-posta, telefon ve teklif formu." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">Atlas<span>Danışmanlık</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hizmetler.html">Hizmetler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html" class="is-active">İletişim</a></li>
+          <li><a class="btn btn-sm" href="iletisim.html">Teklif Al</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">İletişim</p>
+        <h1>Bir mesaj kadar yakınız.</h1>
+        <p>Formu doldurun ya da doğrudan yazın. İş günlerinde 24 saat içinde dönüş yapıyoruz.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>Teklif / görüşme talebi</h2>
+          <form class="form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Ad Soyad</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Adınız ve soyadınız" />
+            </div>
+            <div class="field">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="ornek@sirket.com" />
+            </div>
+            <div class="field">
+              <label for="company">Şirket</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Şirket adı (opsiyonel)" />
+            </div>
+            <div class="field">
+              <label for="topic">Konu</label>
+              <select id="topic" name="topic">
+                <option>Kurumsal strateji</option>
+                <option>Finansal performans</option>
+                <option>Dijital dönüşüm</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Mesaj</label>
+              <textarea id="message" name="message" placeholder="Kısaca ihtiyacınızı anlatın."></textarea>
+            </div>
+            <button class="btn" type="submit">Mesajı gönder</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form-note">
+              Bu form demo amaçlıdır ve veriyi sunucuya göndermez. Gerçek gönderim için
+              README.md dosyasındaki “Formu çalıştırma” bölümüne bakın.
+            </p>
+          </form>
+        </div>
+
+        <div>
+          <h2>İletişim bilgileri</h2>
+          <ul class="info-list">
+            <li>
+              <span>Adres</span>
+              Levent Mah. Örnek Cad. No: 12, Kat 5<br />Beşiktaş / İstanbul
+            </li>
+            <li>
+              <span>E-posta</span>
+              <a href="mailto:info@atlasdanismanlik.example">info@atlasdanismanlik.example</a>
+            </li>
+            <li>
+              <span>Telefon</span>
+              <a href="tel:+902120000000">+90 212 000 00 00</a>
+            </li>
+            <li>
+              <span>Çalışma saatleri</span>
+              Pazartesi–Cuma, 09:00–18:00
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta">
+        <div>
+          <h2>Ön görüşme ücretsiz.</h2>
+          <p class="muted">30 dakikada kapsamı ve takvimi netleştiriyoruz.</p>
+        </div>
+        <a class="btn" href="mailto:info@atlasdanismanlik.example">E-posta gönder</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Atlas Danışmanlık. Tüm hakları saklıdır.</p>
+      <ul class="footer-links">
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
